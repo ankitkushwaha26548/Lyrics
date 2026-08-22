@@ -36,7 +36,7 @@ jobs:
 
       - name: Build frontend
         env:
-          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+          VITE_API_URL: ${{ secrets.VITE_API_URL || 'https://lyrics-uol9.onrender.com/api' }}
         run: npm run build
 
       - name: Upload frontend build
