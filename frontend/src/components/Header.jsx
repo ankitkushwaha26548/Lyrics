@@ -51,7 +51,7 @@ export default function Header() {
 
           {!logged ? (
             <Link to="/login" className="text-green-700 hover:text-green-800">
-              Login
+              Log in
             </Link>
           ) : (
             <>

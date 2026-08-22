@@ -63,7 +63,7 @@ export default function Login() {
 
           <button
             onClick={submit}
-            className="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md mb-3"
+            className="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md mb-3 hover:cursor-pointer"
           >
             Login
           </button>
